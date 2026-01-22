@@ -1,0 +1,5 @@
+run_number: 28
+revision: fae45b8
+build_type: debug
+coverage: n/a
+artifact: out/tiny-web-server_0.1-1+gitfae45b8_dbg_amd64.deb

@@ -1,0 +1,12 @@
+.git
+out
+.ccache
+__pycache__
+*.pyc
+build_report_*.txt
+build_state.json
+*.deb
+coverage_*
+.vscode
+.idea
+*.iml

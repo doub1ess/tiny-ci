@@ -1,0 +1,40 @@
+# Build artifacts
+out/
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# C/C++ cache
+.ccache/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Coverage / test artifacts
+coverage_*
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Packages
+*.deb
+
+# VS Code (GitHub template style: ignore folder contents but allow select files)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+*.vsix
+
+# JetBrains IDEs / IntelliJ / PyCharm
+.idea/
+*.iml

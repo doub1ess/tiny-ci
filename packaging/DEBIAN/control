@@ -1,0 +1,7 @@
+Package: tiny-web-server
+Version: 0.1-1+gitfae45b8
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: StepAn <stepan@example.com>
+Description: Tiny static web server in C

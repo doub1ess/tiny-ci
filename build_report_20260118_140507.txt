@@ -1,0 +1,5 @@
+run_number: 29
+revision: fae45b8
+build_type: coverage
+coverage: 30.4
+artifact: out/tiny-web-server_0.1-1+gitfae45b8_cov_amd64.deb
